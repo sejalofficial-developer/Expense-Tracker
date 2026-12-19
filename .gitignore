@@ -1,0 +1,7 @@
+out/
+*.class
+transactions.csv
+budgets.csv
+report-*.txt
+.idea/
+.vscode/
