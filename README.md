@@ -154,3 +154,8 @@ Transaction and budget information is stored locally using CSV files.
 
 Sejal Yadav
 
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
